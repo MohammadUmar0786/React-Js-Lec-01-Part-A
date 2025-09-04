@@ -1,0 +1,11 @@
+/* We have to write this following code in json file
+to run normally converted js from ts.
+*/
+{
+  "compilerOptions": {
+    "target": "es6",
+    "module": "none",
+    "strict": true,
+    "skipLibCheck": true
+  }
+}
